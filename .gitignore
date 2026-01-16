@@ -1,0 +1,34 @@
+# --- Rust Standard ---
+target/
+**/*.rs.bk
+*.pdb
+
+# --- IDE & Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.iml
+.sublime-project
+.sublime-workspace
+*.vim
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
+*.log
+
+# --- SECURITY: Wallets & Secrets ---
+wallet*.json
+restored*.json
+test_wallet*.json
+*.key
+*.pem
+.env
+.env.local
+
+# --- Temporary ---
+*.tmp
+*.temp
+*.bak
