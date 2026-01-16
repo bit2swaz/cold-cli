@@ -1,0 +1,7 @@
+[package]
+name = "cold-bin"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cold-lib = { path = "../cold-lib" }

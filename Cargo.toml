@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "cold-lib",
+    "cold-bin"
+]
+
+resolver = "2"
